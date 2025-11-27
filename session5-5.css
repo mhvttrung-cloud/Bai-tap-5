@@ -1,0 +1,101 @@
+.Fade-in {
+    background-color: lightgray;
+    color: aliceblue;
+    font-size: 70px;
+    width: 500px;
+    height: 250px;
+    margin: 30px;
+    text-align: center;
+    line-height: 250px;
+    /* transition: 2s; */
+}
+
+.Fade-in:hover {
+    background-color: rgba(211, 211, 211, 0.5);
+    /* opacity: 0.5; */
+}
+
+.Change-Color {
+    background-color: aqua;
+    color: white;
+    width: 500px;
+    height: 250px;
+    margin: 30px;
+    text-align: center;
+    line-height: 250px;
+    font-size: 70px;
+}
+.Change-Color:hover {
+    background-color: lightblue;
+}
+.Grow {
+    background-color: indianred;
+    color: white;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    line-height: 100px;
+    text-align: center;
+    font-size: 30px;
+}
+.Grow:hover:hover {
+    transform: scale(2);
+}
+.Grow-1 {
+    background-color: chocolate;
+    color: white;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    line-height: 100px;
+    text-align: center;
+    font-size: 30px;
+    transition: 1s;
+}
+.Grow-1:hover {
+    transform: scale(2);
+}
+.Rotate {
+    background-color: chocolate;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    line-height: 100px;
+    text-align: center;
+    font-size: 30px;
+    transition: 2s;
+}
+.Rotate:hover {
+    transform: rotate(-45deg);
+}
+
+.STC {
+    background-color: chocolate;
+    width: 300px;
+    height: 100px;
+    margin: 10px;
+    line-height: 100px;
+    text-align: center;
+    font-size: 30px;
+    transition: border-radius 4s,
+    background-color 2s;
+}
+
+.STC:hover {
+    background-color: yellowgreen;
+    border-radius: 50%;
+}
+
+.ib {
+    background-color: chocolate;
+    color: whitesmoke;
+    width:300px;
+    height: 300px;
+    line-height: 300px;
+    text-align: center;
+    font-size: 30px;
+    border: 100px inset black;
+}
+.ib:hover {
+    border-style: inset
+}
